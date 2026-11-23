@@ -2,20 +2,20 @@
   "updated": "2026-11-23",
   "items": [
     {
-      "id": "national-ceremony-audio",
-      "name": "국민의례 음성 · 국기에 대한 경례 맹세문",
-      "session": "1차시 · 시작 전 국민의례",
-      "description": "국기에 대한 경례 맹세문 음성입니다. 강의안 국민의례 장표에서 자동 재생되지 않을 때 여기에서 바로 재생하세요.",
-      "format": "MP3 · 44초",
-      "href": "practice/gukmin-uirye-pledge.mp3"
-    },
-    {
       "id": "hwpx-template",
       "name": "한글파일 실습용 양식 · 2026 한바구니유치원 시범운영 지원 계획(안)",
       "session": "2차시 · 대기 중 업무팁",
       "description": "Claude에 건넬 한글 양식입니다. 추진계획 본문과 신청서·계획서·중간보고·결과보고 서식 4종이 들어 있습니다.",
       "format": "HWPX · 서식 4종",
       "href": "practice/hanbaguni-kindergarten-plan-2026.hwpx"
+    },
+    {
+      "id": "photo-sheet-images",
+      "name": "사진대지 한글파일로 변환할 이미지",
+      "session": "2차시 · 한글파일 만들기",
+      "description": "사진대지 한글파일로 만들 때 첨부할 화면 캡처 이미지 3장(JPG)입니다. 압축을 풀어 사용하세요.",
+      "format": "ZIP · JPG 3장",
+      "href": "practice/photo-sheet-images.zip"
     },
     {
       "id": "sample-data",
