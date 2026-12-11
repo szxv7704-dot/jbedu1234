@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-11",
   "items": [
     {
       "id": "hwpx-template",
@@ -24,14 +24,6 @@
       "description": "개인정보 가리기와 오류 후보 찾기에 사용할 가상 엑셀 자료입니다. 신청 150건, 이름·연락처·주민번호는 모두 가상 정보입니다.",
       "format": "XLSX · 150건",
       "href": "practice/ai-data-practice-virtual-150.xlsx"
-    },
-    {
-      "id": "presentation-reference",
-      "name": "발표자료 실습용 예제·참고자료",
-      "session": "2~3차시 · 본 과정",
-      "description": "발표자료 제작과 디자인 적용에 참고할 예제입니다.",
-      "format": "HTML / PDF",
-      "href": null
     }
   ]
 }
