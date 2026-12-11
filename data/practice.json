@@ -24,6 +24,14 @@
       "description": "개인정보 가리기와 오류 후보 찾기에 사용할 가상 엑셀 자료입니다. 신청 150건, 이름·연락처·주민번호는 모두 가상 정보입니다.",
       "format": "XLSX · 150건",
       "href": "practice/ai-data-practice-virtual-150.xlsx"
+    },
+    {
+      "id": "work-trend-prompt",
+      "name": "업무동향 프롬프트",
+      "session": "예약 작업 · 매일 업무동향 브리핑",
+      "description": "매일 새벽 내 담당 업무의 최근 7일 동향(주요 동향·다른 시도·법령·전북 보도)을 정리해 받는 프롬프트입니다. [나에 대하여] 부분만 내 업무로 바꿔 씁니다.",
+      "format": "HTML · 복사해서 쓰기",
+      "href": "practice/work-trend-prompt.html"
     }
   ]
 }

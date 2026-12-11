@@ -17,7 +17,9 @@
    const url=fileUrl(item.href);
    // mp3는 카드 안에서 바로 재생(가로 전체 폭)
    if(url && /\.mp3$/i.test(url.pathname)){card.classList.add('practice-audio');const au=document.createElement('audio');au.controls=true;au.preload='metadata';au.src=url.href;au.setAttribute('aria-label',item.name+' 재생');card.append(au);}
-   if(url){const a=text('a','다운로드','btn');a.href=url.href;a.download='';a.setAttribute('aria-label',item.name+' 다운로드');bottom.append(a);}
+   // html은 새 탭에서 열고, 나머지는 내려받는다
+   if(url && /\.html$/i.test(url.pathname)){const a=text('a','열기','btn');a.href=url.href;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',item.name+' 새 탭에서 열기');bottom.append(a);}
+   else if(url){const a=text('a','다운로드','btn');a.href=url.href;a.download='';a.setAttribute('aria-label',item.name+' 다운로드');bottom.append(a);}
    else {const pending=text('span','준비 중','btn ghost');pending.setAttribute('aria-disabled','true');bottom.append(pending);}
    card.append(bottom);root.append(card);
   }
