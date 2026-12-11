@@ -76,6 +76,20 @@
           "kind": "ZIP · Windows"
         }
       ]
+    },
+    {
+      "id": "jiumkey",
+      "title": "지움키",
+      "desc": "한글(HWP·HWPX)·엑셀(XLS·XLSX)·PDF 문서에서 개인정보를 찾아 가리는 Windows 프로그램입니다. 인터넷으로 보내지 않고 내 PC에서만 처리하며, 결과는 원본과 다른 파일로 저장한 뒤 개인정보가 남았는지 다시 검사합니다.",
+      "version": "0.1.0",
+      "how": "교육청 누리집 '교직원 제작 도구'에서 내려받기 → 압축 풀기 → 폴더째 두고 지움키.exe 실행",
+      "tags": [
+        "개인정보",
+        "비식별화",
+        "한글파일"
+      ],
+      "href": "https://www.jbe.go.kr/board/view.jbe?boardId=BBS_0000683&menuCd=DOM_000000106011002002&paging=ok&startPage=1&searchType=DATA_TITLE&searchOperation=AND&keyword=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4&dataSid=1178375",
+      "open": "교육청 누리집에서 받기"
     }
   ]
 }
