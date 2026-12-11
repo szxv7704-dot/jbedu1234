@@ -1,4 +1,27 @@
 {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-11",
+  "items": [
+    {
+      "id": "nametag-maker",
+      "title": "명찰 만들기",
+      "desc": "엑셀 명단으로 행사·연수용 양면 명찰을 만듭니다. 앞면은 기관·직위·성명, 뒷면은 식순이나 강의 정보(분반·소주제)를 넣고, 같은 번호끼리 앞뒤가 맞닿게 배치합니다. 설치 없이 브라우저에서 열리며 명단은 PC 밖으로 나가지 않습니다.",
+      "version": "웹판 1.3.0",
+      "date": "2026-11-27",
+      "how": "엑셀 명단 불러오기 → 뒷면 서식 고르기 → 한글(.hwpx) 저장 또는 PDF·인쇄(배율 100%)",
+      "tags": ["행사", "명찰", "한글파일"],
+      "href": "tools/nametag-maker/index.html"
+    },
+    {
+      "id": "flag-pledge-audio",
+      "title": "국기에 대한 경례 맹세문 음성",
+      "desc": "국민의례 때 바로 틀 수 있는 맹세문 낭독 음성입니다. 성인 남자·성인 여자 두 가지(각 약 45초).",
+      "date": "2026-12-11",
+      "how": "행사 시작 전 내려받아 두고, 국민의례 순서에서 재생",
+      "tags": ["행사", "국민의례", "MP3"],
+      "files": [
+        {"name": "성인 남자", "href": "tools/flag-pledge-audio/pledge-male.mp3", "kind": "MP3"},
+        {"name": "성인 여자", "href": "tools/flag-pledge-audio/pledge-female.mp3", "kind": "MP3"}
+      ]
+    }
+  ]
 }
