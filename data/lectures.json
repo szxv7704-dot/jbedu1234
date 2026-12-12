@@ -23,6 +23,11 @@
               "label": "강의안",
               "format": "35장",
               "href": "lectures/ai-work-simplify/slides.html?v=20261212b"
+            },
+            {
+              "label": "PDF",
+              "format": "인쇄용 · 35장",
+              "href": "lectures/ai-work-simplify/slides.pdf"
             }
           ]
         },
@@ -76,7 +81,8 @@
             }
           ]
         }
-      ]
+      ],
+      "pdf": "lectures/ai-work-simplify/slides.pdf"
     }
   ]
 }
