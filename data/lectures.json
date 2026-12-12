@@ -14,7 +14,6 @@
         "개인정보 가리기"
       ],
       "deck": "lectures/ai-work-simplify/slides.html?v=20261212b",
-      "pdf": "lectures/ai-work-simplify/slides.pdf",
       "rows": [
         {
           "name": "전체 강의안 (PART 1~5 합본)",
@@ -24,22 +23,6 @@
               "label": "강의안",
               "format": "35장",
               "href": "lectures/ai-work-simplify/slides.html?v=20261212b"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/slides.html",
-              "download": "00_합본_집중력_강해지는_AI연수.html"
-            },
-            {
-              "label": "PDF",
-              "format": "인쇄·보관용",
-              "href": "lectures/ai-work-simplify/slides.pdf"
-            },
-            {
-              "label": "HTML 전체 묶음",
-              "format": "ZIP · 6개 + 영상 안내",
-              "href": "lectures/ai-work-simplify/slides-html.zip"
             }
           ]
         },
@@ -50,12 +33,6 @@
               "label": "강의안",
               "format": "20장",
               "href": "lectures/ai-work-simplify/part1.html?v=20261212"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/part1.html",
-              "download": "PART1_여기까지_해주는_AI.html"
             }
           ]
         },
@@ -66,12 +43,6 @@
               "label": "강의안",
               "format": "7장",
               "href": "lectures/ai-work-simplify/part2.html?v=20261212"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/part2.html",
-              "download": "PART2_발표자료_만들기.html"
             }
           ]
         },
@@ -82,12 +53,6 @@
               "label": "강의안",
               "format": "4장",
               "href": "lectures/ai-work-simplify/part3.html?v=20261212"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/part3.html",
-              "download": "PART3_루틴_설정하기.html"
             }
           ]
         },
@@ -98,12 +63,6 @@
               "label": "강의안",
               "format": "6장",
               "href": "lectures/ai-work-simplify/part4.html?v=20261212"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/part4.html",
-              "download": "PART4_개인정보_다루기.html"
             }
           ]
         },
@@ -114,12 +73,6 @@
               "label": "강의안",
               "format": "5장",
               "href": "lectures/ai-work-simplify/part5.html?v=20261212"
-            },
-            {
-              "label": "HTML",
-              "format": "로컬 연수용",
-              "href": "lectures/ai-work-simplify/part5.html",
-              "download": "PART5_업무도구_활용하기.html"
             }
           ]
         }
