@@ -33,8 +33,9 @@ const files = x => (x.files || []).map(f => `<a class="btn ghost" href="${esc(hr
 
 // 강의안을 실습 자료처럼 한 줄씩: rows = [{name, files:[{label?, format?, href}]}]. html은 새 탭, 나머지는 내려받기
 const rowFile = f => {
-  const open = /\.html(\?|#|$)/i.test(f.href);
-  return `<a class="practice-file" href="${esc(href(f.href))}"${open ? ' target="_blank" rel="noopener"' : ' download'}>${f.label ? `<span class="pf-label">${esc(f.label)}</span>` : ''}${f.format ? `<span class="pf-format">${esc(f.format)}</span>` : ''}<span class="pf-act">${open ? '열기 ↗' : '받기 ↓'}</span></a>`;
+  const open = !f.download && /\.html(\?|#|$)/i.test(f.href);
+  const dl = f.download ? ` download="${esc(f.download)}"` : ' download';
+  return `<a class="practice-file" href="${esc(href(f.href))}"${open ? ' target="_blank" rel="noopener"' : dl}>${f.label ? `<span class="pf-label">${esc(f.label)}</span>` : ''}${f.format ? `<span class="pf-format">${esc(f.format)}</span>` : ''}<span class="pf-act">${open ? '열기 ↗' : '받기 ↓'}</span></a>`;
 };
 const deckRows = x => `<li class="deck-block" id="${esc(x.id || '')}"><div class="deck-hd"><h3>${esc(x.title)}</h3>${meta([x.time, x.audience])}${x.id === 'ai-work-simplify' ? '<a class="deck-jump" href="#practice">실습 자료 받기 ↓</a>' : ''}</div>
   <ul class="practice-list">${x.rows.map(r => `<li class="practice-row${r.main ? ' main' : ''}"><h3 class="practice-name">${esc(r.name)}</h3><div class="practice-files">${(r.files || []).map(rowFile).join('')}</div></li>`).join('')}</ul></li>`;
