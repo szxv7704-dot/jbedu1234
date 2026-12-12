@@ -112,10 +112,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset
 
 /* 연수생용 실습 자료: 정적 파일 + JSON 목록 */
 #practice{scroll-margin-top:24px}.practice-intro{color:var(--soft);line-height:1.7;font-size:15px}
-.practice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-.practice-card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;min-width:0}
-.practice-session{font-size:13px;font-weight:700;color:var(--acc);margin:0 0 12px}
-.practice-card h3{font-size:19px;line-height:1.5;margin:0}.practice-desc{font-size:14px;line-height:1.7;color:var(--soft);flex:1}
-.practice-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}.practice-format{font-weight:700;font-size:12px;color:var(--soft)}
-.practice-audio{grid-column:1/-1;border-color:var(--acc-line);background:var(--acc-bg)}.practice-audio .practice-desc{flex:none}.practice-audio audio{width:100%;margin-top:6px}
-@media(max-width:680px){.practice-grid{grid-template-columns:1fr}.practice-card{padding:20px}.practice-desc{margin-bottom:0}}
+.practice-list{list-style:none;margin:18px 0 0;padding:0;background:white;border:1px solid var(--line);border-radius:14px}
+.practice-row{display:flex;align-items:center;gap:16px;padding:14px 20px;border-top:1px solid var(--line);min-width:0}
+.practice-row:first-child{border-top:0}
+.practice-name{flex:0 0 260px;margin:0;font-size:17px;line-height:1.5}
+.practice-files{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.practice-file{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid var(--acc-line);border-radius:10px;background:var(--acc-bg);color:var(--ink);text-decoration:none;font-size:14px;max-width:100%}
+a.practice-file:hover{border-color:var(--acc)}
+.pf-label{font-weight:700}.pf-format{color:var(--soft);font-size:12px}.pf-act{color:var(--acc);font-weight:700;font-size:13px;white-space:nowrap}
+.practice-file.pending{background:var(--chip);border-color:var(--line);color:var(--soft)}
+@media(max-width:680px){.practice-row{flex-direction:column;align-items:stretch;gap:10px;padding:16px}.practice-name{flex:none}.practice-file{justify-content:space-between}}
